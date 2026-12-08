@@ -1,1 +1,0 @@
-import{o as e,s as t}from"./index-DFQkaJFC.js";var n=e();function r(){return(0,n.jsxs)(`section`,{className:`page-section`,children:[(0,n.jsx)(`h2`,{children:`Страница не найдена`}),(0,n.jsx)(`p`,{children:`Запрошенного раздела не существует.`}),(0,n.jsx)(t,{to:`/`,children:`Вернуться к задачам`})]})}export{r as default};
